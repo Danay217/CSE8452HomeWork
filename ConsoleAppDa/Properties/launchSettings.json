@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ConsoleAppDa": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
